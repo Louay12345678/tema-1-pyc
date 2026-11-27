@@ -1,0 +1,45 @@
+opcion = input("Elige una opcion: ")
+
+if opcion == "1":
+    numero = int(input("Escribe un numero: "))
+
+    if numero > 0:
+        print("Es positivo")
+    elif numero < 0:
+        print("Es negativo")
+    else:
+        print("Es cero")
+
+elif opcion == "2":
+    numero = 1
+
+    while numero <= 10:
+        print(numero)
+        numero = numero + 1
+
+elif opcion == "3":
+    secreto = 7
+    respuesta = 0
+
+    while respuesta != secreto:
+        respuesta = int(input("Adivina el numero: "))
+
+        if respuesta < secreto:
+            print("Es mas grande")
+        elif respuesta > secreto:
+            print("Es mas pequeño")
+        else:
+            print("Has acertado!")
+
+elif opcion == "4":
+    numero = int(input("Que tabla quieres ver: "))
+
+    for i in range(1, 11):
+        print(numero, "x", i, "=", numero * i)
+
+elif opcion == "5":
+    print("Hasta luego")
+    break
+
+else:
+    print("Opcion incorrecta, prueba otra vez")
